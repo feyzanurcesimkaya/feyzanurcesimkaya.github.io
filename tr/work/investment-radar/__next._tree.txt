@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/1z-u77fu2e92j.css","style"]
+:HL["/_next/static/chunks/3o0aqdu_nia_o.css","style"]
+:HC["/",""]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"investment-radar","s":[]},"h":131168,"c":"$Q5"}]]
+3:[["children",{"s":"work","h":262240,"c":"$Q4"}]]
+2:[["children",{"s":"tr","h":262256,"c":"$Q3"}]]
+1:[["children",{"s":"(tr)","h":262256,"c":"$Q2"}]]
+0:{"b":"Fuydqb26OE9A9m2JWeLKP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://feyzanurcesimkaya.github.io/sitemap.xml

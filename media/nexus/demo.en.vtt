@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.500
+NEXUS AI. Coordinate AI-assisted work. Keep the decision human. Local prototype with fictional demo data; interface in Turkish.
+
+00:00:02.500 --> 00:00:07.200
+Create a task. Pick a workflow: software, research or product.
+
+00:00:07.200 --> 00:00:10.700
+Get a prompt for each role. You copy it to your own AI assistant. NEXUS AI makes no AI calls.
+
+00:00:10.700 --> 00:00:15.567
+Record every answer. Seven roles in fixed order, shown sped up.
+
+00:00:15.567 --> 00:00:18.600
+A person decides. Approval only changes the record. Nothing runs or gets published.
+
+00:00:18.600 --> 00:00:22.100
+Review the history. Each step is listed with its time.
+
+00:00:22.100 --> 00:00:25.300
+Architecture: everything runs on one computer. The external AI assistant is not connected.
+
+00:00:25.300 --> 00:00:28.300
+43 automated tests passing, no third-party packages, no AI API calls.
